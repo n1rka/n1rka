@@ -3,8 +3,9 @@
 ## Hi, I'm Adidas
 
 ## ?? About me ??
-I am a student
-who, for now, knows nothing 
+I’m an 18-year-old student.
+I’m studying to become a game developer.
+C#, Python, C++, HTML — I only know the names)
 ## ! contact information !
 - Email: n1rka_240hz@mail.ru
 - Telegram: @ya_4ypep
