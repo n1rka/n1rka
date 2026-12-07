@@ -2,10 +2,10 @@
 
 ## Hi, I'm Adidas
 
-## ?? About me
+## ?? About me ??
 I am a student
 who, for now, knows nothing 
-## ? contact information
+## ! contact information !
 - Email: n1rka_240hz@mail.ru
 - Telegram: @ya_4ypep
 - My [Son](https://github.com/Sinaaisi)
