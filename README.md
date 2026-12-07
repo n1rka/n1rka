@@ -1,3 +1,4 @@
+<img width="1500" height="500" alt="1bd195e08fd94bb6882aa64c637a9f46" src="https://github.com/user-attachments/assets/710ea277-74bb-4103-9f8f-81938420306b" />
 ## Hi, I'm Adidas
 
 ## ?? About me
